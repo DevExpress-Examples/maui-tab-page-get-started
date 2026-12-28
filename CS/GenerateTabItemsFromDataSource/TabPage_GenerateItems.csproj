@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <!-- Android -->
-    <TargetFrameworks>net9.0-ios;net9.0-android</TargetFrameworks>
+    <TargetFrameworks>net11.0-ios;net11.0-android</TargetFrameworks>
     <OutputType>Exe</OutputType>
     <UseMaui>true</UseMaui>
     <SingleProject>true</SingleProject>
@@ -13,7 +13,7 @@
     <ApplicationId>com.companyname.TabPage_GenerateItems</ApplicationId>
     <!-- Versions -->
     <ApplicationVersion>1</ApplicationVersion>
-    <MauiVersion>9.0.10</MauiVersion>
+    <MauiVersion>11.0.20</MauiVersion>
   </PropertyGroup>
   <ItemGroup>
     <!-- App Icon -->
@@ -27,8 +27,7 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
-    <PackageReference Include="Microsoft.Maui.Controls.Compatibility" Version="$(MauiVersion)" />
-    <PackageReference Include="DevExpress.Maui.Controls" Version="24.2.*" />
+    <PackageReference Include="DevExpress.Maui.Controls" Version="26.2.*" />
   </ItemGroup>
   <PropertyGroup>
     <UseInterpreter Condition="$(TargetFramework.Contains('-android'))">False</UseInterpreter>
